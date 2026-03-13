@@ -174,7 +174,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background: url(../../../imges/Texture30.png) no-repeat center;
+  background: url(../imges/Texture30.png) no-repeat center;
   background-size: cover;
   z-index: -1;
   filter: brightness(0.6);
@@ -277,7 +277,7 @@ body {
   content: '';
   position: absolute;
   inset: 0;
-  background: url(../../../imges/typo_bg.png) no-repeat center;
+  background: url(../imges/typo_bg.png) no-repeat center;
   background-size: cover;
   opacity: 0.4;
   z-index: -1;
